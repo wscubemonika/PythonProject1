@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flask Website</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">My Flask App</div>
+        <nav>
+          <ul>
+    <li><a href="/">Home</a></li>
+    <li><a href="/about">About</a></li>
+    <li><a href="/contact">Contact</a></li>
+</ul>
+
+        </nav>
+    </header>
+
+    <main class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Your New Website</h1>
+            <p>This is a modern, responsive landing page built with Python Flask, HTML, and CSS.</p>
+            <a href="#" class="cta-button">Get Started</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Flask App. All rights reserved.</p>
+    </footer>
+</body>
+</html>
